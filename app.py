@@ -31,7 +31,7 @@ st.set_page_config(
 # --------------------------------------------------
 
 st.title(" PragyanAI Image Processing Studio")
-st.image("elephant")
+st.image("flag")
 st.markdown("""
 Explore fundamental Digital Image Processing techniques
 using Python, Pillow and Streamlit.
